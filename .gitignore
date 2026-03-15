@@ -4,6 +4,12 @@ secrets.h
 # Node
 node_modules/
 
+# KiCad (backups, lock files, local prefs, cache)
+**/*-backups/
+**/~*
+*.kicad_prl
+fp-info-cache
+
 # IDE / OS
 .idea/
 .vscode/
