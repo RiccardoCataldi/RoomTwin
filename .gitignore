@@ -1,0 +1,11 @@
+# Credenziali: mai committare
+secrets.h
+
+# Node
+node_modules/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
